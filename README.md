@@ -1,6 +1,5 @@
-# 🧴 Projeto Natura --- Programação Orientada a Objetos
+# 🧴 Projeto VITRÉA Vitrine de Cosmeticos --- Programação Orientada a Objetos
 
-**Turma:** *NOME DA TURMA AQUI*\
 **Disciplina:** Programação Orientada a Objetos\
 **Tecnologias:** Java • Spring Boot • MySQL • XAMPP
 
